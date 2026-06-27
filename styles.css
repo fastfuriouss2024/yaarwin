@@ -1,0 +1,184 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #ebedf2;
+  color: #1e1f26;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(circle at top, #f8faff 0%, #e6e7f1 55%, #eef0f8 100%);
+}
+
+.page-shell {
+  width: min(100%, 460px);
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 32px;
+  box-shadow: 0 28px 80px rgba(28, 30, 45, 0.12);
+  overflow: hidden;
+  padding: 28px 24px 20px;
+}
+
+.card-header {
+  display: grid;
+  gap: 10px;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  object-fit: cover;
+  background: #20232a;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+}
+
+.brand-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.brand-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #12131a;
+}
+
+.brand-subtitle {
+  font-size: 0.95rem;
+  color: #5b5f72;
+}
+
+.card-description {
+  margin: 0;
+  color: #7b7f92;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.action-row {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 24px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button-primary {
+  background: #e3302c;
+  color: #fff;
+  box-shadow: 0 12px 20px rgba(227, 48, 44, 0.2);
+}
+
+.button-secondary {
+  background: #1d4ed8;
+  color: #fff;
+  box-shadow: 0 12px 20px rgba(29, 78, 216, 0.18);
+}
+
+.hero-card {
+  border-radius: 28px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #08070d 0%, #171520 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 20px 40px rgba(17, 20, 41, 0.16);
+}
+
+.hero-link {
+  display: block;
+}
+
+.hero-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  min-height: 360px;
+}
+
+.share-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 20px 0 18px;
+}
+
+.share-copy {
+  color: #7b7f92;
+  font-size: 0.92rem;
+}
+
+.share-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.share-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  display: inline-grid;
+  place-items: center;
+  background: rgba(37, 42, 63, 0.08);
+  color: #1e1f26;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.share-icon:hover {
+  transform: translateY(-1px);
+  background: rgba(29, 78, 216, 0.12);
+}
+
+.card-footer {
+  display: flex;
+  justify-content: flex-end;
+  color: #5b5f72;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 420px) {
+  .card {
+    padding: 22px 18px 18px;
+  }
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+  }
+}
